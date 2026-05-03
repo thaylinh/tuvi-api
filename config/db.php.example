@@ -1,0 +1,9 @@
+<?php
+// Copy to db.php and fill in your credentials
+return [
+    'host'   => 'localhost',
+    'dbname' => 'your_wp_database',
+    'user'   => 'your_db_user',
+    'pass'   => 'your_db_pass',
+    'prefix' => 'wp_',
+];
